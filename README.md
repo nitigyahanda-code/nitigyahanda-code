@@ -3,16 +3,16 @@
 **Senior Data Analyst · AIB · Dublin, Ireland**
 MSc Business Analytics, Trinity College Dublin
 
-I work at the intersection of **data engineering** and **analytics** — designing datamarts, building ETL pipelines, and turning complex datasets into decisions. Currently building data infrastructure at AIB. 
+I build analytics solutions using Power BI, SQL, and ETL pipelines to turn data into business insights. Currently deepening my skills in Python and modern data tools to transition into more technical data roles.
 
 ---
 
 ## 🛠 Tech stack
 
-**Data Engineering:** SQL · Python · ETL/ELT · Power Query · Azure · AWS · Git
-**Analytics & BI:** Power BI · DAX · Tableau · Qlikview
+**Data Engineering:** SQL · Python · ETL/ELT · Power Query · Git
+**Analytics & BI:** Power BI · DAX · Qlikview · Tableau
 **ML & Stats:** Pandas · NumPy · scikit-learn · Prophet · ARIMA · R
-**Cloud:** Azure (Synapse / Data Factory) · AWS (Cloud Practitioner certified)
+**Cloud:** AWS (Cloud Practitioner certified)
 
 ---
 
@@ -29,7 +29,6 @@ I work at the intersection of **data engineering** and **analytics** — designi
 
 ## 📫 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-nitigyahanda-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/nitigyahanda)
-[![Email](https://img.shields.io/badge/Email-nitigyahanda@gmail.com-D14836?style=flat&logo=gmail)](mailto:nitigyahanda@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nitigyahanda-0A66C2?style=flat&logo=linkedin)](linkedin.com/in/nitigya-handa-a493731a5)
 
 📍 Dublin, Ireland · Eligible to work in Ireland
